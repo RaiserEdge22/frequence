@@ -1,0 +1,22 @@
+name: Reproduce exhibits
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - run: cargo test --locked --offline
+      - run: cargo run --quiet --locked --offline -- demo
+      - run: python -B -m unittest discover -s experiments -v
+      - run: python -B -m experiments.clock

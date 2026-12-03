@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="346" viewBox="0 0 1000 346" role="img" aria-labelledby="title description">
+  <title id="title">FRÉQUENCE: keep the function, change the system</title>
+  <desc id="description">A continuous service line passes through observation, reconfiguration, and withdrawal. After the old tool is removed, an independent test checks the new capability.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#283e41" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="998" height="344" rx="18" fill="#122629" stroke="#345255" stroke-width="2"/>
+  <rect x="28" y="28" width="944" height="290" rx="7" fill="url(#grid)"/>
+  <path d="M48 54H90" stroke="#f3a965" stroke-width="3"/>
+  <g font-family="ui-monospace, Consolas, monospace" fill="#a8d1c5" font-size="16" letter-spacing="2">
+    <text x="104" y="60">FRÉQUENCE / RESEARCH ENGINEERING</text>
+  </g>
+  <g font-family="Georgia, serif" fill="#fcf1d8" font-size="43">
+    <text x="48" y="128">Keep the function. Change the system.</text>
+  </g>
+  <path d="M60 224 H944 M932 217l12 7-12 7" fill="none" stroke="#a8d1c5" stroke-width="2"/>
+  <text x="48" y="195" fill="#a8d1c5" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="2">SERVICE REMAINS AVAILABLE THROUGHOUT</text>
+  <g stroke="#122629" stroke-width="3">
+    <circle cx="64" cy="224" r="8" fill="#f3a965"/>
+    <circle cx="357" cy="224" r="8" fill="#f3a965"/>
+    <circle cx="661" cy="224" r="8" fill="#f3a965"/>
+  </g>
+  <g fill="#f3a965" font-family="ui-monospace, Consolas, monospace" font-size="16" letter-spacing="1.6">
+    <text x="48" y="264">01 / IDENTIFY</text>
+    <text x="342" y="264">02 / RECONFIGURE</text>
+    <text x="646" y="264">03 / WITHDRAW &amp; TEST</text>
+  </g>
+  <g fill="#fcf1d8" font-family="Segoe UI, sans-serif" font-size="15">
+    <text x="48" y="289">Choose a test that can fail.</text>
+    <text x="342" y="289">Protect service during the change.</text>
+    <text x="646" y="289">Remove the tool. Test what remains.</text>
+  </g>
+</svg>
